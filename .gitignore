@@ -4,3 +4,9 @@ data/
 *.parquet
 .crunchdao/
 .ipynb_checkpoints/
+resources/
+prediction/
+main.py
+requirements.txt
+requirements.original.txt
+__pycache__/
